@@ -3,3 +3,4 @@
 * Property renaming
 * Private properties
 * Nullable properties
+* Support parameterless requests
