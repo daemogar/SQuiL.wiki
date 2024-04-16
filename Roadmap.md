@@ -4,3 +4,4 @@
 * Private properties
 * Nullable properties
 * Support parameterless requests
+* DataContext methods protected by default
