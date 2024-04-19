@@ -9,6 +9,7 @@
 * Properties are classes
 * Add support for DEBUG and ASOFDATE as principle parameters to the scripts (these should be required)
 * Fixed insert into where sometimes the properties are not listed and should be
+* Remove table type name injection for table signature mapping
 
 
 ## Support default return values
@@ -76,10 +77,47 @@ public record Response
 }
 ```
 
+## Remove table type name injection for table signature mapping
 
+Developer writes this:
+```sql
+Declare @Params_Students table([StudentID] int, StudentName varchar(200));
+```
 
+Generator modifies to this:
+```sql
+Declare @Params_Students table(
+	[__SQuiL__Table__Type__Params_Students__] varchar(max) default('Params_Students'),
+	[StudentID] int,
+	StudentName varchar(200));
+```
+And then uses it in the DataContext to match into an Object or Table:
+```cs
+...
+var tableTag = reader.GetName(0);
+if(tableTag.StartsWith("__SQuiL__Table__Type__"))
+{
+	switch (tableTag)
+	{
+		case "__SQuiL__Table__Type__Params_Students__":
+		...
+```
 
+Suggestion to leave the table in the Developer query alone (no injection) and use the properties (name and type) as signature:
+```cs
+...
+var tableTag = reader.GetSignature();
+switch (tableTag)
+{
+	case "Students|StudentID:int|StudentName:varchar(200)":
+	...
+```
 
+The GetSigature extension method on the SqlDataReader object would be something like:
+```cs
+// loop through each property and build a pipe delimited list of properties and types 
+// seperated by a colon and prepended by the table name and pipe.
+```
 
 
 
