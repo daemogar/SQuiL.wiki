@@ -28,24 +28,44 @@ Set @Return_IsStudent = 0; -- This is the workaround to have a default value.
 
 The reasoning for this feature is that all parameters are strongly typed. When creating overloads 
 on the object, they can then be guaranteed to be of the expected type if the generator moves them 
-around because of some other change in a related script somewhere.
+around because of some other change in a related script somewhere. Implicit and explicit converters 
+are added to the classes so that the value can continue to be used as the underlying type.
 
 Given the following input and output parameters:
 ```sql
 Declare @Param_StudentID int;
+Declare @Param_Student table(StudentID, Age int);
 Declare @Returns_Participation table(StudentID int, StudentName varchar(100));
 ```
-Should result in the following C# definitions:
+Results in the following C# definitions:
 ```cs
-public record StudentID(int Value);
+public record StudentID(int Value)
+{
+	public static implicit operator int(StudentID id) => id.Value;
+	public static implicit operator StudentID(int value) => new(value);
+	public override string ToString() => Value.ToString();
+}
 
-public record StudentName(string Value);
+public class Age(int Value)
+{
+	... similar to StudentID ...
+}
+
+public class StudentName(string Value)
+{	
+	public static implicit operator string(StudentAge id) => id.Value;
+	public static implicit operator StudentName(string value) => new(value);
+	public override string ToString() => Value;
+}
+
+public record StudentObject(StudentID StudentID, Age Age);
 
 public record ParticipationTable(StudentID StudentID, StudentName StudentName);
 
 public record Request
 {
-	public StudentID { get; init; }
+	public StudentID StudentID { get; init; }
+	public StudentObject Student { get; init; }
 }
 
 public record Response
