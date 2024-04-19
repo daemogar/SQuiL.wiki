@@ -1,12 +1,13 @@
 # Future Development
 * Support default return values (Setting a value in the @Return portion gets removed when the query is generated in code).
-* Support for date and time SQL types
+* Support for date and time SQL types that result into DateOnly and TimeOnly respectively in C#
 * Property renaming
 * Private properties
 * Nullable properties
 * Support parameterless requests
 * DataContext methods protected by default
 * Properties are classes
+* Add support for DEBUG and ASOFDATE as principle parameters to the scripts (these should be required)
 
 
 ## Support default return values
