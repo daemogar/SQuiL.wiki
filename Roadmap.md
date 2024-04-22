@@ -3,7 +3,7 @@
 * Support for date and time SQL types that result into DateOnly and TimeOnly respectively in C#
 * Property renaming
 * Private properties
-* Nullable properties
+* ~~Nullable properties~~ **_Done_**
 * Support parameterless requests
 * DataContext methods protected by default
 * Properties are classes
