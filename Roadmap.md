@@ -13,6 +13,8 @@
 * Fixed insert into where sometimes the properties are not listed and should be
 * Remove table type name injection for table signature mapping
 * Support for SQLite
+* Add exception handling to the the Process methods
+* Make process methods private unless implementing a partial method
 
 
 ## Support default return values
@@ -119,11 +121,10 @@ switch (tableTag)
 The GetSigature extension method on the SqlDataReader object would be something like:
 ```cs
 // loop through each property and build a pipe delimited list of properties and types 
-// seperated by a colon and prepended by the table name and pipe.
+// separated by a colon and prepended by the table name and pipe.
 ```
 
+## Make process methods private unless implementing a partial method
 
-
-
-
+This allows for the method to be public, protected, or internal. If the response should be directly returned this would allow the developer expose the generated process.
 
