@@ -12,6 +12,7 @@
 * Add support for DEBUG and ASOFDATE as principle parameters to the scripts (these should be required)
 * Fixed insert into where sometimes the properties are not listed and should be
 * Remove table type name injection for table signature mapping
+* Support for SQLite
 
 
 ## Support default return values
