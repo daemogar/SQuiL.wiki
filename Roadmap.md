@@ -15,6 +15,7 @@
 * Support for SQLite
 * Add exception handling to the the Process methods
 * Make process methods private unless implementing a partial method
+* Add support for periods in the database name
 
 
 ## Support default return values
