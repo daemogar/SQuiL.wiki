@@ -1,7 +1,7 @@
 # Future Development
 
 * Add warning when there is no AdditionalFiles reference in the csproj file or SQL files
-* Support default return values (Setting a value in the @Return portion gets removed when the query is generated in code).
+* Support default return values
 * Support for date and time SQL types that result into DateOnly and TimeOnly respectively in C#
 * Property renaming
 * ~~Private properties~~ **_Done_**
@@ -19,6 +19,8 @@
 
 
 ## Support default return values
+
+Setting a value in the @Return portion gets removed when the query is generated in code.
 
 Support This:
 ```sql
