@@ -45,7 +45,7 @@ are added to the classes so that the value can continue to be used as the underl
 Given the following input and output parameters:
 ```sql
 Declare @Param_StudentID int;
-Declare @Param_Student table(StudentID int, Age int int);
+Declare @Param_Student table(StudentID int, Age int);
 Declare @Returns_Participation table(StudentID int, StudentName varchar(100));
 ```
 Results in the following C# definitions:
