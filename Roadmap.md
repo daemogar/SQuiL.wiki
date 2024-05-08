@@ -29,7 +29,7 @@ Workaround:
 ```sql
 Declare @Return_IsStudent bit = 0; -- This is needed so the value is not nullable.
 Use BIWarehouse;
-Set @Return_IsStudent = 0; -- This is the workaround to have a default value.
+Set @Return_IsStudent = IsNull(@Return_IsStudent, 0); -- This is the workaround to have a default value.
 ```
 
 
