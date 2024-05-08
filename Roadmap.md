@@ -92,12 +92,12 @@ public record Response
 
 Developer writes this:
 ```sql
-Declare @Params_Students table([StudentID] int, StudentName varchar(200), [StudentAge] int);
+Declare @Returns_Students table([StudentID] int, StudentName varchar(200), [StudentAge] int);
 ```
 
 Generator modifies to this:
 ```sql
-Declare @Params_Students table(
+Declare @Returns_Students table(
 	[__SQuiL__Table__Type__Params_Students__] varchar(max) default('Params_Students'),
 	[StudentID] int,
 	[StudentName] varchar(200),
