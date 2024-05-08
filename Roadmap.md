@@ -4,17 +4,17 @@
 * Support default return values (Setting a value in the @Return portion gets removed when the query is generated in code).
 * Support for date and time SQL types that result into DateOnly and TimeOnly respectively in C#
 * Property renaming
-* Private properties
+* ~~Private properties~~ **_Done_**
 * ~~Nullable properties~~ **_Done_**
 * Support parameterless requests
-* DataContext methods protected by default
+* ~~DataContext methods protected by default~~ **_Done_**
 * Properties are classes
 * Add support for DEBUG and ASOFDATE as principle parameters to the scripts (these should be required)
-* Fixed insert into where sometimes the properties are not listed and should be
+* Fix insert into where sometimes the properties are not listed and should be
 * Remove table type name injection for table signature mapping
 * Support for SQLite
 * Add exception handling to the the Process methods
-* Make process methods private unless implementing a partial method
+* ~~Make process methods protected unless implementing a partial method~~ **_Done_**
 * Add support for periods in the database name
 
 
