@@ -9,13 +9,15 @@
 * Support parameterless requests
 * **_Done_** ~~DataContext methods protected by default~~
 * **_Done_** ~~Properties are classes~~
-* Add support for DEBUG and ASOFDATE as principle parameters to the scripts (these should be required)
+* Debug Settings
+  * **_Done_** ~~Add support for DEBUG and ASOFDATE as principle parameters~~
+  * Add debug settings object for setting the DEBUG and ASOFDATE automatically
 * Fix insert into where sometimes the properties are not listed and should be
 * Remove table type name injection for table signature mapping
 * Support for SQLite
 * Add exception handling to the the Process methods
 * **_Done_** ~~Make process methods protected unless implementing a partial method~~
-* Add support for periods in the database name
+* **_Done_** ~~Add support for periods in the database name~~
 * **_Done_** ~~Add default base context constructor that takes the IConfiguration and passes it to the base class~~
 
 ## Support default return values
