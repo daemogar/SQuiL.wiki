@@ -127,5 +127,7 @@ The GetSigature extension method on the SqlDataReader object would be something 
 
 ## Make process methods private unless implementing a partial method
 
+**DONE**
+
 This allows for the method to be public, protected, or internal. If the response should be directly returned this would allow the developer expose the generated process.
 
