@@ -92,7 +92,7 @@ public record Response
 
 Developer writes this:
 ```sql
-Declare @Params_Students table([StudentID] int, StudentName varchar(200));
+Declare @Params_Students table([StudentID] int, StudentName varchar(200), [StudentAge] int);
 ```
 
 Generator modifies to this:
