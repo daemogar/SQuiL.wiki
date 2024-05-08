@@ -45,7 +45,7 @@ are added to the classes so that the value can continue to be used as the underl
 Given the following input and output parameters:
 ```sql
 Declare @Param_StudentID int;
-Declare @Param_Student table(StudentID, Age int);
+Declare @Param_Student table(StudentID int, Age int int);
 Declare @Returns_Participation table(StudentID int, StudentName varchar(100));
 ```
 Results in the following C# definitions:
@@ -57,12 +57,12 @@ public record StudentID(int Value)
 	public override string ToString() => Value.ToString();
 }
 
-public class Age(int Value)
+public record Age(int Value)
 {
 	... similar to StudentID ...
 }
 
-public class StudentName(string Value)
+public record StudentName(string Value)
 {	
 	public static implicit operator string(StudentAge id) => id.Value;
 	public static implicit operator StudentName(string value) => new(value);
