@@ -95,7 +95,8 @@ Generator modifies to this:
 Declare @Params_Students table(
 	[__SQuiL__Table__Type__Params_Students__] varchar(max) default('Params_Students'),
 	[StudentID] int,
-	StudentName varchar(200));
+	[StudentName] varchar(200),
+	[StudentAge] int);
 ```
 And then uses it in the DataContext to match into an Object or Table:
 ```cs
@@ -109,13 +110,13 @@ if(tableTag.StartsWith("__SQuiL__Table__Type__"))
 		...
 ```
 
-Suggestion to leave the table in the Developer query alone (no injection) and use the properties (name and type) as signature:
+Suggestion to leave the table in the Developer query alone (no injection) and use the properties (name and type in alphabetical order) as signature:
 ```cs
 ...
 var tableTag = reader.GetSignature();
 switch (tableTag)
 {
-	case "Students|StudentID:int|StudentName:varchar(200)":
+	case "StudentID:int|StudentAge:int|StudentName:varchar(200)":
 	...
 ```
 
