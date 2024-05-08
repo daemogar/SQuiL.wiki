@@ -118,7 +118,7 @@ if(tableTag.StartsWith("__SQuiL__Table__Type__"))
 Suggestion to leave the table in the Developer query alone (no injection) and use the properties (name and type in alphabetical order) as signature:
 ```cs
 ...
-var tableTag = reader.GetSignature();
+var tableTag = GetSignature(reader);
 switch (tableTag)
 {
 	case "StudentID:int|StudentAge:int|StudentName:varchar(200)":
