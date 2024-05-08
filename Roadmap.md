@@ -1,21 +1,20 @@
 # Future Development
 
-* **_Done_** ~~Add warning when there is no AdditionalFiles reference in the csproj file or SQL files~~
 * Support default return values
 * Support for date and time SQL types that result into DateOnly and TimeOnly respectively in C#
 * Property renaming
-* **_Done_** ~~Private properties~~
-* **_Done_** ~~Nullable properties~~
 * Support parameterless requests
-* **_Done_** ~~DataContext methods protected by default~~
-* **_Done_** ~~Properties are classes~~
-* Debug Settings
-  * **_Done_** ~~Add support for DEBUG and ASOFDATE as principle parameters~~
-  * **_Done_** ~~Add debug settings object for setting the DEBUG and ASOFDATE automatically~~
 * Fix insert into where sometimes the properties are not listed and should be
 * Remove table type name injection for table signature mapping
 * Support for SQLite
 * Add exception handling to the the Process methods
+* **_Done_** ~~Add warning when there is no AdditionalFiles reference in the csproj file or SQL files~~
+* **_Done_** ~~Private properties~~
+* **_Done_** ~~Nullable properties~~
+* **_Done_** ~~DataContext methods protected by default~~
+* **_Done_** ~~Properties are classes~~
+* **_Done_** ~~Add support for DEBUG and ASOFDATE as principle parameters~~
+* **_Done_** ~~Add debug settings object for setting the DEBUG and ASOFDATE automatically~~
 * **_Done_** ~~Make process methods protected unless implementing a partial method~~
 * **_Done_** ~~Add support for periods in the database name~~
 * **_Done_** ~~Add default base context constructor that takes the IConfiguration and passes it to the base class~~
