@@ -4,19 +4,19 @@
 * Support default return values
 * Support for date and time SQL types that result into DateOnly and TimeOnly respectively in C#
 * Property renaming
-* ~~Private properties~~ **_Done_**
-* ~~Nullable properties~~ **_Done_**
+* **_Done_** ~~Private properties~~
+* **_Done_** ~~Nullable properties~~
 * Support parameterless requests
-* ~~DataContext methods protected by default~~ **_Done_**
+* **_Done_** ~~DataContext methods protected by default~~
 * Properties are classes
 * Add support for DEBUG and ASOFDATE as principle parameters to the scripts (these should be required)
 * Fix insert into where sometimes the properties are not listed and should be
 * Remove table type name injection for table signature mapping
 * Support for SQLite
 * Add exception handling to the the Process methods
-* ~~Make process methods protected unless implementing a partial method~~ **_Done_**
+* **_Done_** ~~Make process methods protected unless implementing a partial method~~
 * Add support for periods in the database name
-
+* **_Done_** ~~Add default base context constructor that takes the IConfiguration and passes it to the base class~~
 
 ## Support default return values
 
