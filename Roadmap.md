@@ -1,6 +1,6 @@
 # Future Development
 
-* Add warning when there is no AdditionalFiles reference in the csproj file or SQL files
+* **_Done_** ~~Add warning when there is no AdditionalFiles reference in the csproj file or SQL files~~
 * Support default return values
 * Support for date and time SQL types that result into DateOnly and TimeOnly respectively in C#
 * Property renaming
