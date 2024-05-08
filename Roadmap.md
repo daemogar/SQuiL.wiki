@@ -8,7 +8,7 @@
 * **_Done_** ~~Nullable properties~~
 * Support parameterless requests
 * **_Done_** ~~DataContext methods protected by default~~
-* Properties are classes
+* **_Done_** ~~Properties are classes~~
 * Add support for DEBUG and ASOFDATE as principle parameters to the scripts (these should be required)
 * Fix insert into where sometimes the properties are not listed and should be
 * Remove table type name injection for table signature mapping
@@ -36,6 +36,8 @@ Set @Return_IsStudent = IsNull(@Return_IsStudent, 0); -- This is the workaround 
 
 
 ## Properties are classes
+
+**_Done_**
 
 The reasoning for this feature is that all parameters are strongly typed. When creating overloads 
 on the object, they can then be guaranteed to be of the expected type if the generator moves them 
