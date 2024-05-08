@@ -121,7 +121,7 @@ Suggestion to leave the table in the Developer query alone (no injection) and us
 var tableTag = GetSignature(reader);
 switch (tableTag)
 {
-	case "StudentID:int|StudentAge:int|StudentName:varchar(200)":
+	case "StudentAge:int|StudentID:int|StudentName:varchar(200)":
 	...
 ```
 
