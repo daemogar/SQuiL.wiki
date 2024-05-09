@@ -5,9 +5,9 @@
 * Property renaming
 * Support parameterless requests
 * Fix insert into where sometimes the properties are not listed and should be
-* Remove table type name injection for table signature mapping
 * Support for SQLite
 * Add exception handling to the the Process methods
+* **_Done_** ~~Remove table type name injection for table signature mapping~~
 * **_Done_** ~~Add warning when there is no AdditionalFiles reference in the csproj file or SQL files~~
 * **_Done_** ~~Private properties~~
 * **_Done_** ~~Nullable properties~~
@@ -89,6 +89,8 @@ public record Response
 ```
 
 ## Remove table type name injection for table signature mapping
+
+**_Done_**
 
 Developer writes this:
 ```sql
