@@ -1,12 +1,14 @@
 # Future Development
 
+* Fix GetSignature in generated code not reading the size for some DB types
+* Fix insert into where sometimes the properties are not listed and should be
 * Support default return values
 * Support for date and time SQL types that result into DateOnly and TimeOnly respectively in C#
 * Property renaming
 * Support parameterless requests
-* Fix insert into where sometimes the properties are not listed and should be
 * Support for SQLite
 * Add exception handling to the the Process methods
+* Devise a way to merge SQL files at generation time
 * **_Done_** ~~Remove table type name injection for table signature mapping~~
 * **_Done_** ~~Add warning when there is no AdditionalFiles reference in the csproj file or SQL files~~
 * **_Done_** ~~Private properties~~
