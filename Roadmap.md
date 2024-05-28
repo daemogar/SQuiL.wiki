@@ -1,5 +1,7 @@
 # Future Development
 
+* Add support for in/out objects and tables (used for when the same data can be an input and output, aka update query)
+* Add support for marking some properties on an in/out object or table as param only or return only
 * Fix GetSignature in generated code not reading the size for some DB types
 * Fix insert into where sometimes the properties are not listed and should be
 * Support default return values
