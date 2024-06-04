@@ -26,6 +26,18 @@
 * **_Done_** ~~Add support for periods in the database name~~
 * **_Done_** ~~Add default base context constructor that takes the IConfiguration and passes it to the base class~~
 
+## Modify input parameters to use user-defined table types
+
+Replace <tablename> in the example below with the name of the table as the developer defined it in the SQuiL file.
+
+```sql
+If Type_ID('[SQuiLTypes.<tablename>]') Is Not Null Begin
+	DROP Type [SQuiLTypes.<tablename>];
+End;
+
+CREATE TYPE [SQuiLTypes.<tablename>] AS TABLE(ID int, Name varchar(100), Age int, PRIMARY KEY (ID));
+```
+
 ## Support default return values
 
 Setting a value in the @Return portion gets removed when the query is generated in code.
@@ -41,7 +53,6 @@ Declare @Return_IsStudent bit = 0; -- This is needed so the value is not nullabl
 Use BIWarehouse;
 Set @Return_IsStudent = IsNull(@Return_IsStudent, 0); -- This is the workaround to have a default value.
 ```
-
 
 ## Properties are classes
 
