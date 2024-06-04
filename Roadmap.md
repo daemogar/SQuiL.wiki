@@ -1,5 +1,7 @@
 # Future Development
 
+* Modify input parameters to use user-defined table types
+* Add check for permissions against each database and operation that is being performed (SELECT, UPDATE, DELETE, CREATE)
 * Add support for in/out objects and tables (used for when the same data can be an input and output, aka update query)
 * Add support for marking some properties on an in/out object or table as param only or return only
 * Fix GetSignature in generated code not reading the size for some DB types
@@ -10,6 +12,7 @@
 * Support parameterless requests
 * Support for SQLite
 * Add exception handling to the the Process methods
+* Enhance query parsing and tokenizer to evaluate the entire file
 * Devise a way to merge SQL files at generation time
 * **_Done_** ~~Remove table type name injection for table signature mapping~~
 * **_Done_** ~~Add warning when there is no AdditionalFiles reference in the csproj file or SQL files~~
