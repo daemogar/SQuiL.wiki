@@ -35,7 +35,12 @@ If Type_ID('[SQuiLTypes.<tablename>]') Is Not Null Begin
 	DROP Type [SQuiLTypes.<tablename>];
 End;
 
-CREATE TYPE [SQuiLTypes.<tablename>] AS TABLE(ID int, Name varchar(100), Age int, PRIMARY KEY (ID));
+CREATE TYPE [SQuiLTypes.<tablename>] AS TABLE(
+	ID int,
+	Name varchar(100),
+	Age int,
+	PRIMARY KEY (ID)
+);
 ```
 
 ## Support default return values
