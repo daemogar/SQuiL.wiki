@@ -1,19 +1,31 @@
 # Future Development
 
+## Critical
+* Support different connection types (ie: SAConnection from the iAnywhere library)
 * Modify input parameters to use user-defined table types
-* Add check for permissions against each database and operation that is being performed (SELECT, UPDATE, DELETE, CREATE)
-* Add support for in/out objects and tables (used for when the same data can be an input and output, aka update query)
-* Add support for marking some properties on an in/out object or table as param only or return only
+
+## Bugs
 * Fix GetSignature in generated code not reading the size for some DB types
 * Fix insert into where sometimes the properties are not listed and should be
-* Support default return values
-* Support for date and time SQL types that result into DateOnly and TimeOnly respectively in C#
-* Property renaming
-* Support parameterless requests
-* Support for SQLite
+
+## Necessary
+* Add check for permissions against each database and operation that is being performed (SELECT, UPDATE, DELETE, CREATE)
 * Add exception handling to the the Process methods
-* Enhance query parsing and tokenizer to evaluate the entire file
+
+## Enhancement
+* Add support for in/out objects and tables (used for when the same data can be an input and output, aka update query)
+* Add support for marking some properties on an in/out object or table as param only or return only
+* Support for date and time SQL types that result into DateOnly and TimeOnly respectively in C#
+
+## Future Ideas
+* Support for SQLite
+* Property renaming
 * Devise a way to merge SQL files at generation time
+* Support default return values
+* Support parameterless requests
+* Enhance query parsing and tokenizer to evaluate the entire file
+
+## Completed
 * **_Done_** ~~Remove table type name injection for table signature mapping~~
 * **_Done_** ~~Add warning when there is no AdditionalFiles reference in the csproj file or SQL files~~
 * **_Done_** ~~Private properties~~
