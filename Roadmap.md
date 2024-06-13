@@ -1,5 +1,10 @@
 # Future Development
 
+## Review
+* Evaluate the DEBUG and ASOFDATE object and implemenation
+* **_Done_** ~~Add support for DEBUG and ASOFDATE as principle parameters~~
+* **_Done_** ~~Add debug settings object for setting the DEBUG and ASOFDATE automatically~~
+
 ## Critical
 * Support different connection types (ie: SAConnection from the iAnywhere library)
 * Modify input parameters to use user-defined table types
@@ -32,8 +37,6 @@
 * **_Done_** ~~Nullable properties~~
 * **_Done_** ~~DataContext methods protected by default~~
 * **_Done_** ~~Properties are classes~~
-* **_Done_** ~~Add support for DEBUG and ASOFDATE as principle parameters~~
-* **_Done_** ~~Add debug settings object for setting the DEBUG and ASOFDATE automatically~~
 * **_Done_** ~~Make process methods protected unless implementing a partial method~~
 * **_Done_** ~~Add support for periods in the database name~~
 * **_Done_** ~~Add default base context constructor that takes the IConfiguration and passes it to the base class~~
