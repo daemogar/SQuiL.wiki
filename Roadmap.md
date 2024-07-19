@@ -18,6 +18,7 @@
 * Add exception handling to the the Process methods
 
 ## Enhancement
+* Add configuration to overrides generated method and return mock data.
 * Add support for in/out objects and tables (used for when the same data can be an input and output, aka update query)
 * Add support for marking some properties on an in/out object or table as param only or return only
 * Support for date and time SQL types that result into DateOnly and TimeOnly respectively in C#
